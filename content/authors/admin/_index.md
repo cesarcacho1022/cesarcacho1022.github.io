@@ -25,7 +25,7 @@ role: Data Scientist & Educator
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Patience is bitter, but its fruit is sweet (Rousseau)
+  - name: La paciencia es amarga, pero el fruto dulce (Rousseau)
 #    url: https://openai.com/
 
 # Social network links
@@ -34,26 +34,18 @@ profiles:
   - icon: at-symbol
     url: 'cesar.cacho@outlook.com'
     label: Correo Personal
-  #- icon: brands/x
-  #  url: https://twitter.com/GetResearchDev
-  #- icon: brands/instagram
-  #  url: https://www.instagram.com/chechin_cl/
     label: Conoce un poco más de mí
   - icon: brands/github
     url: https://github.com/cesarcacho1022
     label: Conoce mi repositorio de proyectos
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/cesarcacholeon/
-  #- icon: academicons/google-scholar
-  #  url: https://scholar.google.com/
-  #- icon: academicons/orcid
-  #  url: https://orcid.org/
 
 interests:
   - Inteligencia Artificial 
   - Machine Learning
   - Visión Computacional
-  - Edge IA
+  - TinyML
 
 education:
   - area: MA in Data Science (Candidate)
@@ -70,40 +62,31 @@ education:
     institution: Universidad Nacional Mayor de San Marcos
     date_start: 2018-03-01
     date_end: 2023-12-01
-    # summary: |
-    #  GPA: 3.8/4.0
 
-    #  Courses included:
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
   - area: Study Abroad Program in Data Science
     institution: Universidad de Guadalajara, México
     date_start: 2021-08-01
     date_end: 2022-01-01
-    #summary: |
-    #  GPA: 3.4/4.0
-    #  
-    #  Courses included:
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
-
 
 work:
+
+  - position: AI Government Specialist
+    company_name: Financiera Efectiva
+    #company_url: ''
+    #company_logo: ''
+    date_start: 2024-11-01
+    date_end: ''
+
   - position: Senior Analyst Data Science MSI
     company_name: Banco de Crédito del Perú (BCP)
     #company_url: ''
     #company_logo: ''
     date_start: 2024-11-01
-    date_end: ''
-    #summary: |2-
-    #  Responsibilities include:
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
-    #  - lorem ipsum dolor sit amet, consectetur adipiscing elit
+    date_end: '2025-12-07'
+
+
   - position: Risk Validation Data Science
-    company_name: Financiera CrediScotia
+    company_name: Banco Santander Consumer
     company_url: ''
     company_logo: ''
     date_start: 2013-08-01
@@ -132,7 +115,7 @@ skills:
         description: ''
         icon: puzzle-piece
 
-      - name: statistics
+      - name: Statistics
         description: ''
         icon: chart-bar-square
 
@@ -150,14 +133,6 @@ skills:
       - name: Running
         description: ''
         icon: person-simple-walk
-
-      - name: Dogs
-        description: ''
-        icon: cat
-
-      - name: Photography
-        description: ''
-        icon: camera
 
 languages:
   - name: Spanish
