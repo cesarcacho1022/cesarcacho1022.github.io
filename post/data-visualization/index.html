@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: August 24, 2025 --><html lang="en-us" dir="ltr"
+<!-- Last Published: March 2, 2026 --><html lang="en-us" dir="ltr"
       data-wc-theme-default="system">
   
 <head>
@@ -63,7 +63,7 @@
   
     
       
-        <link rel="stylesheet" href="/css/main.7956d5d7b59bb9595f4cf15286ee80be60e393ac629e077025f9c2b91b827f3b.css" integrity="sha256-eVbV17WbuVlfTPFShu6AvmDjk6xingdwJfnCuRuCfzs=" crossorigin="anonymous">
+        <link rel="stylesheet" href="/css/main.9383219f05e764379e25dd5a995a8f0e4e149d1424c908ab0151752de828b960.css" integrity="sha256-k4MhnwXnZDeeJd1amVqPDk4UnRQkyQirAVF1LegouWA=" crossorigin="anonymous">
       
     
   
@@ -169,8 +169,8 @@
   
 
   
-  <link rel="icon" type="image/png" href="/media/icon_hu_28a7ce0c2f791ff5.png" />
-  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hu_23b984eff1a3bcca.png" />
+  <link rel="icon" type="image/png" href="/media/icon_hu_14a68bcc1686c27a.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hu_fb2617271c8b19c9.png" />
 
   <link rel="canonical" href="https://cesarcacho1022.github.io/post/data-visualization/" />
 
@@ -303,63 +303,6 @@
         
         
         
-      
-    
-      
-      
-        
-        
-          
-        
-          
-        
-          
-        
-          
-        
-          
-        
-        
-        
-      
-    
-      
-      
-        
-        
-          
-        
-          
-        
-          
-        
-          
-        
-          
-        
-        
-        
-      
-    
-      
-      
-        
-        
-          
-        
-          
-        
-          
-        
-          
-        
-          
-        
-        
-        
-      
-    
-      
       
     
   
@@ -1154,7 +1097,7 @@
             
               
               
-              <img src="/author/cesar-cacho/avatar_hu_23976387154f093c.webp" 
+              <img src="/author/cesar-cacho/avatar_hu_b4500ffdf9972eb0.webp" 
                    width="16"
                    height="16"
                    alt="César Cacho" 
@@ -1216,9 +1159,9 @@
         
         <div class="article-header article-container featured-image-wrapper mt-4 mb-16" style="max-width: 720px; max-height: 480px;">
           <div style="position: relative">
-            <img srcset="/post/data-visualization/featured_hu_d1604c389e739442.webp 320w, /post/data-visualization/featured_hu_3d5ab8836c527586.webp 480w, /post/data-visualization/featured_hu_2ff1759f0d3ad138.webp 640w, /post/data-visualization/featured_hu_9fbaf08e709c8c55.webp 720w, /post/data-visualization/featured_hu_36e54949d7bcd457.webp 720w"
+            <img srcset="/post/data-visualization/featured_hu_4495693f0ff522a4.webp 320w, /post/data-visualization/featured_hu_7794e3ce4499aa60.webp 480w, /post/data-visualization/featured_hu_72f628ff26166f1.webp 640w, /post/data-visualization/featured_hu_92e97c1ee0bd4b0d.webp 720w, /post/data-visualization/featured_hu_5cb97d213663ba65.webp 720w"
                  sizes="(max-width: 480px) 100vw, (max-width: 640px) 90vw, (max-width: 720px) 80vw, 720px"
-                 src="/post/data-visualization/featured_hu_d1604c389e739442.webp" 
+                 src="/post/data-visualization/featured_hu_4495693f0ff522a4.webp" 
                  width="720" 
                  height="480" 
                  alt="" 
@@ -1244,7 +1187,7 @@
 
 
 
-<div id="chart-476218359" class="chart"></div>
+<div id="chart-459782361" class="chart"></div>
 <script>
   (function() {
     async function fetchChartJSON() {
@@ -1262,7 +1205,7 @@
 
       fetchChartJSON().then(chart => {
         console.debug('Plotting chart...')
-        window.Plotly.newPlot('chart-476218359', chart.data, chart.layout, {responsive: true});
+        window.Plotly.newPlot('chart-459782361', chart.data, chart.layout, {responsive: true});
       });
     }, 500 );
   })();
@@ -1367,8 +1310,8 @@ Crash --> [*]
 </div>
 <h2 id="data-frames">Data Frames</h2>
 <p>Save your spreadsheet as a CSV file in your page&rsquo;s folder and then render it by adding the <em>Table</em> shortcode to your page:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-go" data-lang="go"><span class="line"><span class="cl"><span class="p">{{&lt;</span> <span class="nx">table</span> <span class="nx">path</span><span class="p">=</span><span class="s">&#34;results.csv&#34;</span> <span class="nx">header</span><span class="p">=</span><span class="s">&#34;true&#34;</span> <span class="nx">caption</span><span class="p">=</span><span class="s">&#34;Table 1: My results&#34;</span> <span class="p">&gt;}}</span>
-</span></span></code></pre></div><p>renders as</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-go" data-lang="go"><span class="line"><span class="cl"><span class="p">{{&lt;</span><span class="w"> </span><span class="nx">table</span><span class="w"> </span><span class="nx">path</span><span class="p">=</span><span class="s">&#34;results.csv&#34;</span><span class="w"> </span><span class="nx">header</span><span class="p">=</span><span class="s">&#34;true&#34;</span><span class="w"> </span><span class="nx">caption</span><span class="p">=</span><span class="s">&#34;Table 1: My results&#34;</span><span class="w"> </span><span class="p">&gt;}}</span><span class="w">
+</span></span></span></code></pre></div><p>renders as</p>
 
 
 
@@ -1590,9 +1533,9 @@ Crash --> [*]
     
     <img
       class="mr-4 h-24 w-24 rounded-full"
-      srcset="/author/cesar-cacho/avatar_hu_2e3a1c9e3ded1390.webp 96w, /author/cesar-cacho/avatar_hu_9af9e94212df5eb5.webp 192w, /author/cesar-cacho/avatar_hu_aab8e0fa185df57a.webp 288w, /author/cesar-cacho/avatar_hu_5a37ed32af1d24bd.webp 384w"
+      srcset="/author/cesar-cacho/avatar_hu_e7e019fd56e21c4c.webp 96w, /author/cesar-cacho/avatar_hu_204cc0334b30ddbc.webp 192w, /author/cesar-cacho/avatar_hu_55c255263d0838ab.webp 288w, /author/cesar-cacho/avatar_hu_dd95f304b56eea20.webp 384w"
       sizes="96px"
-      src="/author/cesar-cacho/avatar_hu_2e3a1c9e3ded1390.webp"
+      src="/author/cesar-cacho/avatar_hu_e7e019fd56e21c4c.webp"
       width="96"
       height="96"
       alt="César Cacho"
@@ -1803,7 +1746,7 @@ Crash --> [*]
 
   
   <p class="powered-by text-center">
-    © 2025 Me. This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0" rel="noopener noreferrer" target="_blank">CC BY NC ND 4.0</a>
+    © 2026 Me. This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0" rel="noopener noreferrer" target="_blank">CC BY NC ND 4.0</a>
   </p>
   
 
