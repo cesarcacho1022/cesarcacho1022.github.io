@@ -36,14 +36,12 @@ sections:
           parallax: false
   - block: markdown
     content:
-      title: '📚 My Research'
+      title: '📚 Mi Investigación'
       subtitle: ''
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        Soy Científico de datos, actualmente estoy trabajando en el marco de Gobierno de IA de una entidad financiera. Asimismo, he desarrollado habilidades de gestión, trabajo de equipo y entendimiento de negocio en banca. El proposito de ello, es poder ayudar y aconsejar a personas interesadas en incorporarse en este gran mundo aclarando sus dudas y ayudandolos en desarrollar su potencial.
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
-        
-        Please reach out to collaborate 😃
+        Contactame para colaborar 😃
     design:
       columns: '1'
   - block: collection

@@ -1,11 +1,11 @@
 ---
-title: "An example preprint / working paper"
+title: "Mentor en Maratón de Innovación UPC 2025"
 authors:
-- admin
-date: "2019-04-07T00:00:00Z"
+  - César Cacho
+date: "2025-11-07T00:00:00Z"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-01-01T00:00:00Z"
+publishDate: "2025-11-01T00:00:00Z"
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -16,13 +16,14 @@ publication_types: ["article"]
 publication: ""
 publication_short: ""
 
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
+abstract: Participación estratégica como Mentor Especialista en la Maratón de Innovación 28h (UPC 2025), organizada por el equipo de Innovación Educativa de la Universidad Peruana de Ciencias Aplicadas. Durante el evento, se brindó acompañamiento técnico y metodológico a equipos multidisciplinarios de estudiantes en las fases críticas de ideación, prototipado y validación de soluciones. El enfoque de la mentoría se centró en asegurar la viabilidad tecnológica y el propósito social de los proyectos, fortaleciendo el vínculo entre la educación superior y el desarrollo de soluciones creativas para desafíos del mundo real.
 
 # Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
+summary: Mentoría especializada en procesos de ideación y validación tecnológica para estudiantes durante la Maratón de Innovación 28h de la UPC (2025).
 
 tags:
-- Large Language Models
+- Mentoría
+- Innovación Educativa
 
 featured: true
 
@@ -30,25 +31,25 @@ hugoblox:
   ids:
     arxiv: 1512.04133v1
 
-links:
-- type: preprint
-  provider: arxiv
-  id: 1512.04133v1
-- type: code
-  url: https://github.com/HugoBlox/hugo-blox-builder
-- type: slides
-  url: https://www.slideshare.net/
-- type: dataset
-  url: "#"
-- type: poster
-  url: "#"
-- type: source
-  url: "#"
-- type: video
-  url: https://youtube.com
-- type: custom
-  label: Custom Link
-  url: http://example.org
+# links:
+# - type: preprint
+#   provider: arxiv
+#   id: 1512.04133v1
+# - type: code
+#   url: https://github.com/HugoBlox/hugo-blox-builder
+# - type: slides
+#   url: https://www.slideshare.net/
+# - type: dataset
+#   url: "#"
+# - type: poster
+#   url: "#"
+# - type: source
+#   url: "#"
+# - type: video
+#   url: https://youtube.com
+# - type: custom
+#   label: Custom Link
+#   url: http://example.org
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 

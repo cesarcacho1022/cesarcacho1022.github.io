@@ -1,22 +1,21 @@
 ---
-title: 'An example conference paper'
+title: 'Ponente CREATECH - TinyML'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
 # and it will be replaced with their full name and linked to their profile.
 authors:
-  - admin
-  - Robert Ford
+  - César Cacho
 
 # Author notes (optional)
 author_notes:
   - 'Equal contribution'
   - 'Equal contribution'
 
-date: '2013-07-01T00:00:00Z'
+date: '2025-11-15T00:00:00Z'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2017-01-01T00:00:00Z'
+publishDate: '2025-11-15T00:00:00Z'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -27,13 +26,13 @@ publication_types: ['paper-conference']
 publication: In *Hugo Blox Builder Conference*
 publication_short: In *ICW*
 
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
+abstract: Ponencia magistral presentada en el Instituto Continental (Huancayo) en noviembre de 2025 sobre el paradigma emergente de TinyML. Durante la sesión, se analizó cómo la ejecución de modelos de Machine Learning en dispositivos de ultra baja potencia está redefiniendo las reglas tecnológicas actuales. Se exploró la convergencia entre el aprendizaje automático embebido y el Internet de las Cosas Inteligentes (IoIT), destacando el potencial de estas tecnologías para resolver problemas locales mediante inteligencia distribuida.
 
 # Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
+summary: "Ponencia sobre el impacto de TinyML y el IoIT en el ecosistema tecnológico actual, presentada en el Instituto Continental de Huancayo (2025)."
 
 tags:
-  - Large Language Models
+  - TinyML
 
 # Display this page in the Featured widget?
 featured: true
@@ -44,19 +43,19 @@ hugoblox:
     doi: 10.5555/123456
 
 # Custom links
-links:
-  - type: pdf
-    url: ""
-  - type: code
-    url: https://github.com/HugoBlox/hugo-blox-builder
-  - type: dataset
-    url: https://github.com/HugoBlox/hugo-blox-builder
-  - type: slides
-    url: https://www.slideshare.net/
-  - type: source
-    url: https://github.com/HugoBlox/hugo-blox-builder
-  - type: video
-    url: https://youtube.com
+# links:
+#   - type: pdf
+#     url: ""
+#   - type: code
+#     url: https://github.com/HugoBlox/hugo-blox-builder
+#   - type: dataset
+#     url: https://github.com/HugoBlox/hugo-blox-builder
+#   - type: slides
+#     url: https://www.slideshare.net/
+#   - type: source
+#     url: https://github.com/HugoBlox/hugo-blox-builder
+#   - type: video
+#     url: https://youtube.com
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.

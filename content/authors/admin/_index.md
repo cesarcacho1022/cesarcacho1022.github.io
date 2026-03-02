@@ -32,7 +32,7 @@ organizations:
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'cesar.cacho@outlook.com'
+    url: 'mailto:cesar.cacho@outlook.com'
     label: Correo Personal
   - icon: brands/github
     url: https://github.com/cesarcacho1022
