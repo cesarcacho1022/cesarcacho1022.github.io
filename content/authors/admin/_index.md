@@ -34,7 +34,6 @@ profiles:
   - icon: at-symbol
     url: 'cesar.cacho@outlook.com'
     label: Correo Personal
-    label: Conoce un poco más de mí
   - icon: brands/github
     url: https://github.com/cesarcacho1022
     label: Conoce mi repositorio de proyectos
